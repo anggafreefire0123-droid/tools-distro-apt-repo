@@ -1,0 +1,9 @@
+Package: tools-distro
+Version: 1.0.0
+Architecture: all
+Maintainer: anggafreefire0123-droid
+Depends: proot-distro
+Description: Menu pengelola distro Linux untuk Termux
+Filename: tools-distro_1.0.0_all.deb
+Size: 2540
+SHA256: db6dc1a6c660d34604583405080a2293a9aa6c1e8bb56932749204625dce64f2
